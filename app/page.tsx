@@ -92,6 +92,12 @@ export default function Page() {
           >
             → 受講者はこちら（クイズへ）
           </a>
+          <a
+            href="/mock"
+            className="block text-center text-purple-600 hover:text-purple-700 font-medium text-sm mt-3 transition-colors duration-200"
+          >
+            → 設計資料・UIモックを見る
+          </a>
         </div>
       </div>
     </div>
